@@ -1,5 +1,5 @@
 {% set name = "osmnx" %}
-{% set version = "2.2.0" %}
+{% set version = "2.2.1" %}
 {% set python_min = "3.12" %}
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: da7dd76814f3c8c8eee913e1f13f1505d74e946fcd5e015a0d3e2f7de5280576
+  sha256: 349734979f2892f1c39d1ac2591a2ce81067b926fe3b09438e8b660798529d7a
 
 build:
   number: 0
